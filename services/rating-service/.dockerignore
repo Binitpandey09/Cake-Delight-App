@@ -1,0 +1,14 @@
+# Kept out of the build context so the image stays small and never captures
+# local state or secrets. Used from Phase 7 onward.
+node_modules
+npm-debug.log
+.env
+.env.local
+.git
+.gitignore
+coverage
+*.log
+logs
+tests
+jest.config.js
+.dockerignore

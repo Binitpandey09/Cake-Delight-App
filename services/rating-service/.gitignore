@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files - .env.example IS committed, .env is NEVER committed
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+
+# Build output
+dist/
+
+# OS files
+.DS_Store
+
+# IDE folders
+.idea/
+.vscode/
