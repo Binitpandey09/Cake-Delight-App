@@ -1,0 +1,19 @@
+{
+  "name": "cake-delight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cake Delight - repository-root tooling only. This is NOT an npm workspace; each service in services/ is an independent, independently deployable package with its own package.json and its own dependencies.",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write \"docs/**/*.md\" \"frontend/**/*.{html,css,js}\" \"*.js\""
+  },
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "UNLICENSED"
+}

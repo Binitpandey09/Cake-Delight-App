@@ -1,0 +1,2 @@
+# Reserved for Phase 8 - Kubernetes manifests (Deployments, Services, ConfigMaps,
+# Secrets, PVCs). No Kubernetes file exists before Phase 8.
