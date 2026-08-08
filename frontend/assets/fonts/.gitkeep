@@ -1,0 +1,12 @@
+# Reserved for Phase 6.
+#
+# The web font is SELF-HOSTED here rather than linked from a CDN such as Google
+# Fonts, for the same reason the cake images are locally bundled: the application
+# must render correctly on a machine with no internet access.
+#
+# A CDN font link would leave the interface falling back to a system font during
+# an offline demo or assessment - and would add a third-party request on every
+# page load in a project that otherwise has no external dependencies at runtime.
+#
+# Expected contents from Phase 6: the .woff2 files and the @font-face rules that
+# reference them from ../../style.css.

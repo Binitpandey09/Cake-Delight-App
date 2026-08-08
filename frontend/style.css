@@ -1,0 +1,10 @@
+/*
+ * Cake Delight - stylesheet.
+ *
+ * Phase 0 placeholder: intentionally empty. Reserved for Phase 6, which builds
+ * the layout, design tokens and responsive catalog grid here.
+ *
+ * Plain CSS only - no preprocessor, no build step. The web font is self-hosted
+ * from assets/fonts/ rather than linked from a CDN, so the application renders
+ * correctly on a machine with no internet access.
+ */
